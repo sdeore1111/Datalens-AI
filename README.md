@@ -2,7 +2,6 @@
 
 <div align="center">
 
-![DataLens AI Banner](screenshots/banner.png)
 
 **Enterprise-grade data intelligence platform with AI-powered insights**
 
