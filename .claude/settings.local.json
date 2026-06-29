@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(mkdir \"D:\\\\Project\\\\DataLens AI\\\\backend\\\\routers\")",
+      "PowerShell(cd \"D:\\\\Project\\\\DataLens AI\"; Get-ChildItem -Recurse -File | Where-Object { $_.FullName -notmatch 'node_modules|\\\\.next|venv|__pycache__|\\\\.git' } | Select-Object -ExpandProperty FullName | Sort-Object)",
+      "Bash(Test-Path *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
